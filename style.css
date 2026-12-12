@@ -1,0 +1,32 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.letter-spacing {
+  letter-spacing: 1.5px;
+}
+
+.hero-section {
+  min-height: 75vh;
+  background: linear-gradient(rgba(15, 18, 24, 0.72), rgba(15, 18, 24, 0.72)),
+    url("https://images.unsplash.com/photo-1614164185128-e4aa99c4367e?auto=format&fit=crop&w=1400&q=80")
+      center / cover no-repeat;
+}
+
+.hero-subtitle {
+  max-width: 620px;
+}
+
+.watch-img {
+  height: 230px;
+  object-fit: cover;
+}
+
+.watch-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.watch-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.12) !important;
+}
